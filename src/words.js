@@ -744,7 +744,7 @@ const ANSWER_ENTRIES = [
     partOfSpeech: "emër",
     syllables: "by-rek",
     clue: "Petë të holla me mbushje brenda.",
-    definition: "Gjellë me petë të holla dhe mbushje me djathë, mish ose perime.",
+    definition: "Ushqim brumi i pjekur, me petë të holla dhe mbushje me djathë, mish ose perime.",
     example: "Për mëngjes hëngrëm byrek me spinaq.",
     region: "standard",
   },
